@@ -1,0 +1,122 @@
+[
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": " ",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": " "
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": "Борода - это брутально.",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": "A beard is rugged."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": "Тонкий аромат тыквы пробуждает вкус к жизни.",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": "The subtle aroma of pumpkin awakens your appetite for life."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": "Танцуй так, будто ни кто не смотрит.",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": "Dance as if no one is watching."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": "Только виниловые пластинки и микстейп.",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": "Just vinyl records and a mixtape."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": "Рубашка с поднятым воротником только для вечерних свиданий.",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": "A shirt with a turned-up collar is only for evening dates."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": false,
+
+        "title_rus": "Обычный единорог",
+        "desc_rus": "#без_мейкапа #без_фильтров #бесстыжий #селфи #солнцезащитные_очки #обычный #TGIF #не_заботит_внешний_вид",
+
+        "title_eng": "Basic unicorn",
+        "desc_eng": "#no_makeup #no_filters #no_shame #selfie #sunglasses #ordinary #TGIF #don't_care_about_my_appearance"
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "RegularUnicorn",
+        "isNarwhal": true,
+
+        "title_rus": "Нарвал",
+        "desc_rus": "Эта карта без магических сил, но она определенно милая!",
+
+        "title_eng": "Narwhal",
+        "desc_eng": "This card doesn't have any magical powers, but it's definitely cute!"
+    }
+]

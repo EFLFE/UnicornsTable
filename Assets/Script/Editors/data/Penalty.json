@@ -1,0 +1,149 @@
+[
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Видеоняня",
+        "desc_rus": "Ваши карты на руках видят все игроки.",
+
+        "title_eng": "Nanny cam",
+        "desc_eng": "Your cards will be visible to all players."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Пандамониум",
+        "desc_rus": "Все ваши карты с Единорогами считаются Пандами. Карты, которые воздействуют на карты с Единорогами, не воздействуют на ваших панд.",
+
+        "title_eng": "Pandamonium",
+        "desc_eng": "All of your cards featuring unicorns are considered pandas. Cards that affect cards featuring unicorns do not affect your pandas."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Колючая проволока",
+        "desc_rus": "Каждый раз, когда карта Единорог кладется или покидает вашу Конюшню, СБРОСЬТЕ 1 карту.",
+
+        "title_eng": "Barbed wire",
+        "desc_eng": "Every time a Unicorn card is placed in or removed from your Stable, DISCARD 1 card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": true,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Крошечная конюшня",
+        "desc_rus": "Каждый раз, когда у вас появляется больше 5 карт с Единорогами в вашей Конюшне, ПОЖЕРТВУЙТЕ 1 карту с Единорогом.",
+
+        "title_eng": "Tiny stable",
+        "desc_eng": "Every time you have more than 5 Unicorn cards in your Stable, SACRIFICE 1 Unicorn card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Замедление",
+        "desc_rus": "Вы не можете играть Мгновенными картами.",
+
+        "title_eng": "Slowdown",
+        "desc_eng": "You cannot play Instant cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": true,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Изуверский ритуал",
+        "desc_rus": "В начале своего хода принеси в жертву 1 единорожка, а затем возьми 1 карту.",
+
+        "title_eng": "Sadistic Ritual",
+        "desc_eng": "At the beginning of your turn, sacrifice 1 unicorn, then draw 1 card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Penalty",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "play": "%PenaltyPlay%",
+
+        "title_rus": "Ослепляющий свет",
+        "desc_rus": "Инициирующие эффекты ваших кард с единорогами не активны.",
+
+        "title_eng": "Blinding light",
+        "desc_eng": "The trigger effects of your unicorn cards are not active."
+    }
+]

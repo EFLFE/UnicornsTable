@@ -1,0 +1,194 @@
+[
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 1,
+
+        "extraCount": 0,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Радужная аура",
+        "desc_rus": "Ваших единорогов нельзя уничтожены.",
+
+        "title_eng": "Rainbow aura",
+        "desc_eng": "Your unicorns cannot be destroyed."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 1,
+
+        "extraCount": 2,
+        "cardType": "Bonus",
+        "hideFor2Players": true,
+        "extraPack": true,
+
+        "title_rus": "Радужная грива",
+        "desc_rus": "Эта карта кладется в вашу Конюшню, только если в ней уже есть карта с Обычным Единорогом. Если эта карта находится в вашей Конюшне в начале вашего хода, то вы можете переместить одну карту с Обычным Единорогом из руки прямо в вашу Конюшню.",
+
+        "title_eng": "Rainbow Mane",
+        "desc_eng": "This card is placed in your Stable only if there is already a Regular Unicorn card there. If this card is in your Stable at the start of your turn, you may move one Regular Unicorn card from your hand directly to your Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 1,
+
+        "extraCount": 0,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Двойной подскок",
+        "desc_rus": "Можете сыграть двумя картами в течение фазы «Действуйте» во время вашего хода.",
+
+        "title_eng": "Double dutch",
+        "desc_eng": "You may play two cards during the “Act” phase on your turn."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 1,
+
+        "extraCount": 1,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Сверкающая бомба",
+        "desc_rus": "Можете ПОЖЕРТВОВАТЬ 1 карту, затем УНИЧТОЖЬТЕ 1 карту.",
+
+        "title_eng": "Glitter Bomb",
+        "desc_eng": "You may SACRIFICE 1 card. If you do so, DESTROY 1 card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 1,
+
+        "extraCount": 0,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Ритуал призыва",
+        "desc_rus": "Можете СБРОСИТЬ 2 карты с Единорогами, затем переместите 1 карту с Единорогом из колоды Сброса в вашу Конюшню.",
+
+        "title_eng": "Summoning Ritual",
+        "desc_eng": "You may SACRIFICE 2 Unicorn cards. If you do so, move 1 Unicorn card from the Discard pile to your Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 0,
+
+        "extraCount": 0,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Единорожье лассо",
+        "desc_rus": "Можете УКРАСТЬ 1 карту с Единорогом. В конце вашего хода верните украденную карту с Единорогом в ту Конюшню, из которой вы ее украли.",
+
+        "title_eng": "Unicorn Lasso",
+        "desc_eng": "You may STEAL 1 Unicorn card. At the end of your turn, return the stolen Unicorn card to the Stable from which you stole it."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 0,
+
+        "extraCount": 1,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "ЕЕЙ!",
+        "desc_rus": "Карты, которыми вы играете, не могут быть остановлены Мгновенной картой.",
+
+        "title_eng": "Yay!",
+        "desc_eng": "The cards you play cannot be stopped by an Instant."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 0,
+
+        "extraCount": 2,
+        "cardType": "Bonus",
+        "hideFor2Players": true,
+        "extraPack": true,
+
+        "title_rus": "Дополнительный хвост",
+        "desc_rus": "Эта карта кладется в вашу Конюшню только если в ней есть карта с Обычным Единорогом. В начале вашего хода вы можете ВЫТЯНУТЬ одну дополнительную карту.",
+
+        "title_eng": "Extra tail",
+        "desc_eng": "This card is placed in your Stable only if there is a card featuring a Regular Unicorn in it. At the start of your turn, you may DRAW one additional card."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 0,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Радужное лассо",
+        "desc_rus": "В начале вашего хода вы можете СБРОСИТЬ 3 карты, чтобы УКРАСТЬ единорога.",
+
+        "title_eng": "Rainbow Lasso",
+        "desc_eng": "At the start of your turn, you may DISCARD 3 cards to STEAL a unicorn."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 1,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Автомат с игрушками",
+        "desc_rus": "В начале вашего хода вы можете СБРОСИТЬ карту, чтобы взять карту из колоды.",
+
+        "title_eng": "Claw machine",
+        "desc_eng": "At the start of your turn, you may DISCARD a card to draw a card from the deck."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 5,
+        "spriteCol": 6,
+
+        "extraCount": 2,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Конская артиллерия",
+        "desc_rus": "В начале вашего хода вы можете СБРОСИТЬ 2 карты, чтобы УНИЧТОЖИТЬ единорога.",
+
+        "title_eng": "Stable artillery",
+        "desc_eng": "At the start of your turn, you may DISCARD 2 cards to DESTROY the unicorn."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 6,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "Bonus",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Кофеиновый передоз",
+        "desc_rus": "Если эта карта находится в вашей Конюшне в начале вашего хода, вы можете ПОЖЕРТВОВАТЬ карту, чтобы взять 2 карты из колоды.",
+
+        "title_eng": "Caffeine overload",
+        "desc_eng": "If this card is in your Stable at the start of your turn, you may SACRIFICE the card to draw 2 cards from the deck."
+    },
+]

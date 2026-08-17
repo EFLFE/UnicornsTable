@@ -1,0 +1,249 @@
+[
+    {
+        "textureIndex": 1,
+        "spriteRow": 9,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": true,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш нарвал",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby narwhal",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 0,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 1,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 2,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 3,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 4,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 5,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 6,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 7,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 8,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 9,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 0,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 1,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "Baby",
+        "isSuperTpru": false,
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Малыш единорог",
+        "desc_rus": "Если эта карта будет пожертвована, уничтожена или возвращена в руку, верните ее в Питомник.",
+
+        "title_eng": "Baby Unicorn",
+        "desc_eng": "If this card is sacrificed, destroyed, or returned to your hand, return it to the Nursery."
+    },
+]

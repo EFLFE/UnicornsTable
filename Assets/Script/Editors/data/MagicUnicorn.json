@@ -1,0 +1,735 @@
+[
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": true,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Великий нарвал",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете найти в колоде игральных карт 1 карту с названием 'Нарвал' и взять ее в руку. После перемешайте колоду игральных карт.",
+
+        "title_eng": "The Great Narwhal",
+        "desc_eng": "When this card is placed in your Stable, you may search the deck for 1 card named ‘Narwhal’ and add it to your hand. Then shuffle the deck."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": true,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Утонченный нарвал",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете найти в колоде игральных карт Усиливающую карту и взять в руки. После перемешайте колоду карт.",
+
+        "title_eng": "Classy Narwhal",
+        "desc_eng": "When this card is placed in your Stable, you may search the deck of playing cards for a Power-Up card and add it to your hand. Then shuffle the deck."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Носорогорог",
+        "desc_rus": "Если эта карта находится в вашей Конюшне в начале хода, вы можете УНИЧТОЖИТЬ 1 единорога, после чего ваш ход заканчивается.",
+
+        "title_eng": "Rhinocorn",
+        "desc_eng": "If this card is in your Stable at the start of your turn, you may DESTROY 1 unicorn, after which your turn ends."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": true,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Коварный нарвал",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете найти в колоде игральных карт Ослабляющую карту и взять в руки. Перемешайте колоду карт.",
+
+        "title_eng": "Shabby the Narwhal",
+        "desc_eng": "When this card is placed in your Stable, you may search the deck for a Weakening card and add it to your hand. Shuffle the deck."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Щенорог",
+        "desc_rus": "Каждый раз, когда любой игрок начинает свой ход, перетащите эту карту в Конюшню этого игрока. Эта карта не может быть пожертвована или уничтожена.",
+
+        "title_eng": "Puppicorn",
+        "desc_eng": "Every time a player takes their turn, move this card to that player’s Stable. This card cannot be sacrificed or destroyed."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": true,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Нарвал - торпеда",
+        "desc_rus": "Когда эта карта кладется в вашу конюшню, ПОЖЕРТВУЙТЕ все Ослабляющие карты.",
+
+        "title_eng": "Narwhal Torpedo",
+        "desc_eng": "When this card is placed in your stable, SACRIFICE all Weakening cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Единорог - черный рыцарь",
+        "desc_rus": "Если одна из ваших карт с Единорогами будет уничтожена, то взамен вы можете ПОЖЕРТВОВАТЬ эту карту.",
+
+        "title_eng": "Black Knight Unicorn",
+        "desc_eng": "If one of your Unicorn cards is destroyed, you may SACRIFICE that card instead."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Тучный единорог",
+        "desc_rus": "Эта карта считается за две карты Единорогов. Вы не можете играть Мгновенными картами.",
+
+        "title_eng": "Ginormous Unicorn",
+        "desc_eng": "This card counts as two Unicorn cards. You cannot play Instant cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Единорог - русалка",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете выбрать любого игрока и заставить его взять на руку карту из его Конюшни на ваш выбор.",
+
+        "title_eng": "Mermaid Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may choose any player and force them to draw a card of your choice from their Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Единорог - зомби",
+        "desc_rus": "Если эта карта находится в вашей Конюшне в начале вашего хода, вы можете СБРОСИТЬ одну карту с Единорогом и выбрать одну карту с Единорогом из колоды сброса. Переместите ее в вашу Конюшню, затем немедленно перейдите к последней фазе вашего хода.",
+
+        "title_eng": "Zombie Unicorn",
+        "desc_eng": "If this card is in your Stable at the start of your turn, you may DISCARD one Unicorn card and choose one Unicorn card from the discard pile. Move it to your Stable, then immediately proceed to the last phase of your turn."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Бензопиларог",
+        "desc_rus": "Когда эта карта кладется в вашу конюшню, вы можете ПОЖЕРТВОВАТЬ или УНИЧТОЖИТЬ одну Усиливающую или Ослабляющую карту.",
+
+        "title_eng": "Chainsaw unicorn",
+        "desc_eng": "When this card is placed in your stable, you may SACRIFICE or DESTROY one Buff or Debuff card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Крайне плодовитый единорог",
+        "desc_rus": "Если эта карта находится в вашей Конюшне в начале вашего хода, вы можете сбросить 1 карту, после чего перетащить карту с Малышом Единорогом из Питомника в вашу Конюшню.",
+
+        "title_eng": "Extremely fertile unicorn",
+        "desc_eng": "If this card is in your Stable at the start of your turn, you may discard 1 card, then drag the Baby Unicorn card from the Nursery to your Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Надоедлевый летающий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете выбрать любого игрока. Этот игрок должен СБРОСИТЬ 1 карту. Если эта карта будет пожертвована или уничтожена, верните ее обратно в те карты, которые у вас на руках.",
+
+        "title_eng": "Annoying Flying Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may choose any player. That player must DISCARD 1 card. If this card is sacrificed or destroyed, return it to your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": true,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Очаровательный нарвал",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете УКРАСТЬ 1 Усиливающую карту.",
+
+        "title_eng": "Alluring narwhal",
+        "desc_eng": "When this card is placed in your Stable, you may STEAL 1 Enhancer card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": true,
+        "extraPack": true,
+
+        "title_rus": "Бьютирог",
+        "desc_rus": "Обычные единороги теперь не могут входить в стойла других игроков (только в твоё).",
+
+        "title_eng": "Beauticorn",
+        "desc_eng": "Regular unicorns can no longer enter other players' stables (only yours)."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "Tpru; DrawCard",
+
+        "title_rus": "Жадный летающий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, ВЫТЯНИТЕ 1 карту. Если эта карта пожертвована или уничтожена, верните ее обратно к картам на руках.",
+
+        "title_eng": "Greedy Flying Unicorn",
+        "desc_eng": "When this card is placed in your Stable, DRAW 1 card. If this card is sacrificed or destroyed, return it to your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Америрог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, выберите любого игрока и вытяните 1 карту из тех карт, которые находятся у него на руках.",
+
+        "title_eng": "Americorn",
+        "desc_eng": "When this card is placed in your Stable, choose any player and draw 1 card from their hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Магический которог",
+        "desc_rus": "Эта карта не может быть уничтожена или подвержена другим эффектам Магических карт.",
+
+        "title_eng": "Magical kittencorn",
+        "desc_eng": "This card cannot be destroyed or affected by other Magic card effects."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Ламарог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, каждый игрок должен СБРОСИТЬ по одной карте. Перетасуйте колоду Сброса с колодой игральных карт.",
+
+        "title_eng": "Llamacorn",
+        "desc_eng": "When this card is placed in your Stable, each player must DISCARD one card. Shuffle the Discard Pile with the deck of playing cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 4,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Акуларог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете ПОЖЕРТВОВАТЬ эту карту. Если вы это сделаете, УНИЧТОЖЬТЕ 1 карту с Единорогом.",
+
+        "title_eng": "Shark with a horn",
+        "desc_eng": "When this card is placed in your Stable, you may SACRIFICE this card. If you do, DESTROY 1 Unicorn card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": true,
+        "extraPack": false,
+
+        "title_rus": "Радужный единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, Вы можете поместить карту с Обычным Единорогом из вашей руки непосредственно в свою Конюшню.",
+
+        "title_eng": "Rainbow Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may put a Regular Unicorn card from your hand directly into your Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Уничтожитель единорогов",
+        "desc_rus": "Если эта карта пожертвована или уничтожена, вы можете УНИЧТОЖИТЬ 1 карту с Единорогом.",
+
+        "title_eng": "Stabby the Unicorn",
+        "desc_eng": "If this card is sacrificed or destroyed, you may DESTROY 1 card featuring a Unicorn."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Кукурузный рог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, ВЫТЯНИТЕ 2 карты и СБРОСЬТЕ 1 карту.",
+
+        "title_eng": "Unicorn on the cob",
+        "desc_eng": "When this card is placed in your Stable, DRAW 2 cards and DISCARD 1 card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Единорог - ангел",
+        "desc_rus": "Если этот единорожек должен быть принесён в жертву или уничтожен, можешь сбросить 1 карту, чтобы его спасти.",
+
+        "title_eng": "Angel Unicorn",
+        "desc_eng": "If this unicorn is to be sacrificed or destroyed, you may discard 1 card to save it."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Величественный летающий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете выбрать карту с Единорогом из колоды Сброса и добавить ее в руку. Если эта карта будет пожертвована или уничтожена, верните ее обратно в руку.",
+
+        "title_eng": "Majestic Flying Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may choose a Unicorn card from the Discard pile and add it to your hand. If this card is sacrificed or destroyed, return it to your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Магический летающий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете выбрать Магическую карту из колоды Сброса и добавить ее себе в руку. Если эта карта будет пожертвована или уничтожена, верните ее обратно в руку.",
+
+        "title_eng": "Magical Flying Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may choose a Magic card from the Discard pile and add it to your hand. If this card is sacrificed or destroyed, return it to your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Фениксорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, СБРОСЬТЕ 1 карту. Если эта карта пожертвована или уничтожена, перенесите ее обратно в вашу Конюшню в том случае, если у вас есть как минимум 1 карта на руках.",
+
+        "title_eng": "Unicorn Phoenix",
+        "desc_eng": "When this card is placed in your Stable, DISCARD 1 card. If this card is sacrificed or destroyed, return it to your Stable if you have at least 1 card in your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Единорог - разрушитель",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, каждый игрок должен ПОЖЕРТВОВАТЬ 1 карту с Единорогом.",
+
+        "title_eng": "Extremely destructive unicorn",
+        "desc_eng": "When this card is placed in your Stable, each player must SACRIFICE 1 Unicorn card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Стремительно летящий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете выбрать Мгновенную карту из колоды Сброса и добавить ее в руку. Если эта карта будет пожертвована или уничтожена, верните в руку.",
+
+        "title_eng": "Swift flying unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may choose an Instant card from the Discard pile and add it to your hand. If this card is sacrificed or destroyed, return it to your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 3,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Чарующий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете СБРОСИТЬ карту. Если вы сделали это, УКРАДИТЕ карту Единорога.",
+
+        "title_eng": "Seductive Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may DISCARD a card. If you do so, STEAL a Unicorn card."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 2,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Единорог - некромант",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете СБРОСИТЬ двух единорогов с руки, чтобы взять единорога из колоды сброса и добавить его в свою Конюшню.",
+
+        "title_eng": "Necromancer Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may DISCARD two unicorns from your hand to take a unicorn from the discard pile and add it to your Stable."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 3,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Единорог - оракул",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, посмотрите три верхние карты в колоде и возьмите одну из них в свою руку, а затем верните две другие наверх колоды в любом порядке.",
+
+        "title_eng": "Oracle Unicorn",
+        "desc_eng": "When this card is placed in your Stable, look at the top three cards of the deck, take one of them into your hand, and then return the other two to the top of the deck in any order."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 4,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Единорог - темный ангел",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете ПОЖЕРТВОВАТЬ карту единорога, чтобы взять из колоды сброса единорога и добавить его в свою Конюшню.",
+
+        "title_eng": "Dark Angel Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may SACRIFICE a unicorn card to take a unicorn from the discard pile and add it to your Stable."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 7,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": true,
+        "extraPack": false,
+
+        "title_rus": "Матушка гусыня",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, вы можете взять Малыша Единорога из ПИТОМНИКА и добавить его в свою Конюшню.",
+
+        "title_eng": "Mother Goose unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may take the Baby Unicorn from the NURSERY and add it to your Stable."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 9,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Вечно молодой единорог",
+        "desc_rus": "Если эта карта находится в вашей Конюшне в начале вашего хода, замените единорога в Конюшне любого игрока Малышом Единорогом. Замененного единорога положите в колоду сброса.",
+
+        "title_eng": "Eternal young unicorn",
+        "desc_eng": "If this card is in your Stable at the start of your turn, replace a unicorn in any player’s Stable with a Baby Unicorn. Place the replaced unicorn in the discard pile."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 0,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Геймерог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, Вы можете положить Усиливающую карту из своей руки в свою Конюшню.",
+
+        "title_eng": "Gamercorn",
+        "desc_eng": "When this card is placed in your Stable, you may put a Boost card from your hand into your Stable."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 1,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Единорог просто космос",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, замешайте карты в руках всех игроков и колоду сброса и игровую колоду. После этого каждый игрок берет пять карт из колоды.",
+
+        "title_eng": "Unicorn of the cosmos",
+        "desc_eng": "When this card is placed in your Stable, shuffle the cards in all players’ hands, the discard pile, and the deck. Then, each player draws five cards from the deck."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 2,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Единорог службы спасения",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, каждый игрок ЖЕРТВУЕТ все Ослабляющие карты. НАЙДИТЕ в колоде Усиливающую карту и поместите ее непосредственно в свою Конюшню.",
+
+        "title_eng": "Disaster relief Unicorn",
+        "desc_eng": "When this card is placed in your Stable, each player SACRIFICES all Weakening cards. FIND a Strengthening card in the deck and place it directly into your Stable."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 3,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Единорог - дресировщий",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, Вы можете сбросить 2 карты, чтобы выбрать 2 единорогов из стопки сброса и добавить их к себе в руку.",
+
+        "title_eng": "Creature master Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may discard 2 cards to choose 2 unicorns from the discard pile and add them to your hand."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 5,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Легендарный летающий единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню каждый игрок должен сбросить карту. Если эта карта ПОЖЕРТВОВАНА или УНИЧТОЖЕНА, верните ее в свою руку.",
+
+        "title_eng": "Legendary Flying Unicorn",
+        "desc_eng": "When this card is placed in your Stable, each player must discard a card. If this card is SACRIFICED or DESTROYED, return it to your hand."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 6,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Самый гордый единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, каждый игрок должен отдать вам карту из своей руки.",
+
+        "title_eng": "The Proudest Unicorn",
+        "desc_eng": "When this card is placed in your Stable, each player must give you a card from their hand."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 7,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Самый рогатый единорог",
+        "desc_rus": "Если эта карта находится в вашей Конюшне в начале вашего хода, вы можете переместить единорога из Конюшни любого игрока в вашу Конюшню. В конце вашего хода, переместите единорога обратно в его первоначальную Конюшню.",
+
+        "title_eng": "The Horniest Unicorn",
+        "desc_eng": "If this card is in your Stable at the start of your turn, you may move a unicorn from any player’s Stable to your Stable. At the end of your turn, move the unicorn back to its original Stable."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 8,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Стимпанк единорог",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, Вы можете положить Усиливающую карту из своей руки в свою Конюшню.",
+
+        "title_eng": "Steampunk Unicorn",
+        "desc_eng": "When this card is placed in your Stable, you may put a Boost card from your hand into your Stable."
+    }
+]

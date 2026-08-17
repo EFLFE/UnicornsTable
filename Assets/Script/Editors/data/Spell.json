@@ -1,0 +1,289 @@
+[
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 2,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "Tpru; Draw2Cards; Discard3Cards; RepeatStage2",
+
+        "title_rus": "Череда удач",
+        "desc_rus": "ВЫТЯНИТЕ 2 карты и СБРОСЬТЕ 3 карты, затем сыграйте еще один ход.",
+
+        "title_eng": "Change of Luck",
+        "desc_eng": "DRAW 2 cards and SACRIFICE 3 cards, then take another turn."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 2,
+
+        "extraCount": 2,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "playConditions": "AnyUnicornCanBeDestroy",
+        "play": "SelectUnicornToDestroy; Tpru; DestroySelectedCards",
+
+        "title_rus": "Яд для единорогов",
+        "desc_rus": "Уничтожьте одного единорога.",
+
+        "title_eng": "Unicorns Poison",
+        "desc_eng": "Defeat one unicorn."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 2,
+
+        "extraCount": 2,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "SelectOtherPlayer; SelectCardInStableFromSelectedPlayer; Tpru; ForSelectedPlayers = TakeSelectedCardFromStable, DiscardCard",
+
+        "title_rus": "Лягание",
+        "desc_rus": "Выберите любого игрока. Верните 1 карту из его Конюшни в карты, которые у него на руках. Выбранный игрок должен СБРОСИТЬ 1 карту.",
+
+        "title_eng": "Back Kick",
+        "desc_eng": "Choose any player. Return 1 card from their Stable to their hand. The chosen player must SACRIFICE 1 card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 2,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "SelectOtherPlayer; Tpru; StealCardOpenly",
+
+        "title_rus": "Наглое воровство",
+        "desc_rus": "Выберите любого игрока и загляните в карты, которые у него на руках. Выберите 1 карту из тех, что у него на руках, и добавьте ее к своим картам.",
+
+        "title_eng": "Blatant Thievery",
+        "desc_eng": "Choose any player and look at the cards in their hand. Choose 1 card from their hand and add it to your hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 2,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "SelectBonusOrDebuffFromAnyStable; SelectAnyPlayer; Tpru; MoveSelectedCardsToSelectedPlayerStable",
+
+        "title_rus": "Перенаправление",
+        "desc_rus": "Переместите одну Усиливающую или Ослабляющую карту из Конюшни любого игрока в Конюшню любого другого игрока.",
+
+        "title_eng": "Re-Target",
+        "desc_eng": "Move one Boost or Debuff card from any player's Stable to any other player's Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 5,
+        "spriteCol": 2,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "SelectUnicornFromStable; SelectOtherPlayer; Tpru; ForSelectedPlayers =; SelectUnicornFromSelectedStable",
+
+        "title_rus": "Обмен единорогами",
+        "desc_rus": "Переместите 1 карту с Единорогом из своей Конюшни в Конюшню любого другого игрока, затем УКРАДИТЕ 1 карту с Единорогом из его же Конюшни.",
+
+        "title_eng": "Unicorn Swap",
+        "desc_eng": "Move 1 Unicorn card from your Stable to another player's Stable, then STEAL 1 Unicorn card from that player's Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 6,
+        "spriteCol": 2,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Целенаправленное уничтожение",
+        "desc_rus": "ПОЖЕРТВУЙТЕ или УНИЧТОЖЬТЕ Усиливающую или Ослабляющую карту.",
+
+        "title_eng": "Targeted destruction",
+        "desc_eng": "SACRIFICE or DESTROY a Buff or Debuff card."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 7,
+        "spriteCol": 2,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "title_rus": "Кнопка сброса",
+        "desc_rus": "Каждый игрок должен ПОЖЕРТОВАТЬ всеми Усиливающими и Ослабляющими картами. Перетасуйте колоду Сброса с колодой игральных карт.",
+
+        "title_eng": "Reset button",
+        "desc_eng": "Each player must SACRIFICE all their Buff and Debuff cards. Shuffle the Discard Pile with the deck of playing cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 2,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Нечестная сделка",
+        "desc_rus": "Обменяйтесь картами на руках с другим игроком.",
+
+        "title_eng": "A shady deal",
+        "desc_eng": "Swap the cards in your hand with another player."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 2,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Выгодная сделка",
+        "desc_rus": "Возьмите 3 карты и сбросьте одну (не обязательно из взятых).",
+
+        "title_eng": "Good deal",
+        "desc_eng": "Draw 3 cards and discard one."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 0,
+        "spriteCol": 1,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Сверкающее торнадо",
+        "desc_rus": "Верните одну карту из Конюшни каждого игрока в карты, которые у них на руках.",
+
+        "title_eng": "Glitter tornado",
+        "desc_eng": "Return one card from each player's Stable to their hand."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 1,
+        "spriteCol": 1,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "play": "",
+
+        "title_rus": "Уменьшитель единорогов",
+        "desc_rus": "Выберите любого игрока. Переместите все его карты с Единорогами из Конюшни в стопку сброса без активации эффектов. Затем переместите такое же количество карт с Малышами Единорогами из Питомника в Конюшню этого игрока.",
+
+        "title_eng": "Unicorn Shrinkray",
+        "desc_eng": "Choose any player. Move all of their Unicorn cards from the Stable to the discard pile without triggering any effects. Then move the same number of Baby Unicorn cards from the Nursery to that player’s Stable."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 2,
+        "spriteCol": 1,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Мистический водоворот",
+        "desc_rus": "Каждый игрок должен СБРОСИТЬ по одной карте. Перетасуйте колоду Сброса с колодой игральных карт.",
+
+        "title_eng": "Mystical Vortex",
+        "desc_eng": "Each player must discard one card. Shuffle the discard pile with the deck of playing cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 3,
+        "spriteCol": 1,
+
+        "extraCount": 1,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Два по цене одного",
+        "desc_rus": "Пожертвуйте одну карту, затем уничтожьте 2 карты.",
+
+        "title_eng": "Two-for-One",
+        "desc_eng": "Sacrifice one card, then destroy two cards."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 4,
+        "spriteCol": 1,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Встряска",
+        "desc_rus": "СБРОСЬТЕ эту карту и карты на руках и перетасуйте колоду Сброса с колодой игральных карт. ВЫТЯНИТЕ 5 карт.",
+
+        "title_eng": "Shake up",
+        "desc_eng": "Discard this card and the cards in your hand, then shuffle the Discard Pile with the deck of playing cards. Draw 5 cards."
+    },
+    {
+        "textureIndex": 1,
+        "spriteRow": 8,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "Spell",
+        "hideFor2Players": false,
+        "extraPack": false,
+
+        "play": "",
+
+        "title_rus": "Поцелуй жизни",
+        "desc_rus": "Возьмите единорога из колоды сброса и добавьте его в свою Конюшню.",
+
+        "title_eng": "Kiss of Life",
+        "desc_eng": "Take a unicorn from the discard pile and add it to your Stable."
+    }
+]

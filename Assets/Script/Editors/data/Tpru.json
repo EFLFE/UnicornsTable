@@ -1,0 +1,36 @@
+[
+    {
+        "textureIndex": 0,
+        "spriteRow": 8,
+        "spriteCol": 6,
+
+        "extraCount": 0,
+        "cardType": "Tpru",
+        "isSuperTpru": true,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Мощное ржание",
+        "desc_rus": "Играйте эту карту, когда любой другой игрок пытается сыграть свою карту. Отмените активацию эффекта той карты и сбросте ее. Эта карта не может быть остановлена Ржанием.",
+
+        "title_eng": "Super neigh",
+        "desc_eng": "Play this card when any other player tries to play a card. Cancel the activation of that card's effect and discard it. This card cannot be stopped by Laughter."
+    },
+    {
+        "textureIndex": 0,
+        "spriteRow": 9,
+        "spriteCol": 6,
+
+        "extraCount": 13,
+        "cardType": "Tpru",
+        "isSuperTpru": false,
+        "extraPack": false,
+        "nsfw": false,
+
+        "title_rus": "Ржание",
+        "desc_rus": "Играйте эту карту, когда любой другой игрок пытается сыграть свою карту. Отмените активацию эффекта той карты и сбросте ее.",
+
+        "title_eng": "Neigh",
+        "desc_eng": "Play this card when any other player tries to play a card. Cancel the activation of that card's effect and discard it."
+    },
+]

@@ -1,0 +1,21 @@
+[
+    {
+    	"comment": "Я не буду это кодить! К чёрту",
+
+        "textureIndex": 1,
+        "spriteRow": 4,
+        "spriteCol": 5,
+
+        "extraCount": 0,
+        "cardType": "MagicUnicorn",
+        "isNarwhal": false,
+        "hideFor2Players": false,
+        "extraPack": true,
+
+        "title_rus": "Косплей единорога",
+        "desc_rus": "Когда эта карта кладется в вашу Конюшню, выберите единорога в Конюшне любого другого игрока. Эта карта получает эффект выбранной карты. Если выбранная вами карта единорога ПОЖЕРТВОВАНА, УНИЧТОЖЕНА или возвращена в руку: эта карта теряет свой эффект.",
+
+        "title_eng": "Unicorn cosplay",
+        "desc_eng": "When this card is placed in your Stable, choose a unicorn in any other player’s Stable. This card gains the effect of the chosen card. If the unicorn you chose is SACRIFICED, DESTROYED, or returned to its owner’s hand: this card loses its effect."
+    },
+]
